@@ -1,0 +1,14 @@
+# Preview screenshots (generated locally, not part of the site)
+preview-*.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node (if added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
